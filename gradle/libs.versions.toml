@@ -2,7 +2,7 @@
 mlkit-face = "16.1.7"
 mlkit-pose = "18.0.0-beta5"
 agp = "9.5.3"
-kotlin = "2.4.21"
+kotlin = "2.5.0"
 ksp = "2.3.14"
 coroutines = "1.11.0"
 hilt = "2.60.1"
